@@ -1,52 +1,42 @@
 DARE
 
-A gamified real-world challenge platform.
+Make life a little less ordinary.
 
-DARE turns everyday actions into missions. Complete challenges, earn XP, level up, and unlock rewards.
+DARE is a challenge-based app that gives you a reason to step outside your comfort zone, try new things, and make the most of your day.
 
-Features
+Take on daily dares, earn XP, build streaks, and work your way through increasingly difficult challenges. Whether it’s something simple or something that genuinely pushes you, every dare is an opportunity to do something different.
 
-* Daily Dares — Rotating challenges across multiple categories.
-* Difficulty Levels — Five tiers of challenges with increasing rewards.
-* XP System — Earn experience through completed missions.
-* Level Progression — Advance through levels as you accumulate XP.
-* Streaks — Maintain consistency through consecutive completions.
-* Screen Time Rewards — Earn entertainment time by completing challenges.
-* The Game Master — A central identity responsible for delivering missions and shaping the experience.
+What You Can Do
 
-Progression System
+* Daily Dares — Get a fresh set of challenges to tackle every day.
+* Difficulty Levels — Choose between Easy, Medium, Hard, Extreme, and Insane.
+* XP & Levels — Earn XP for completing dares and watch your progress add up.
+* Streaks — Keep your momentum going by completing challenges consistently.
+* Rewards — Turn completed challenges into tangible rewards, including earned screen time.
+* The Game Master — Your guide through DARE, delivering challenges and adding a little mystery to the experience.
+* Pandora’s Box — Open the door to unexpected challenges and surprises.
 
-Difficulty	Reward
-Easy	Low XP
-Medium	Moderate XP
-Hard	High XP
-Extreme	Very High XP
-Insane	Maximum XP
+How It Works
 
-Design
+1. Pick a dare. Find something that interests you or pushes your limits.
+2. Get it done. Take the challenge into the real world.
+3. Earn your rewards. Collect XP, build your streak, and progress.
+4. Do it again. Keep challenging yourself and see how far you can go.
 
-* Primary: Deep Navy
-* Accent: Toxic Neon Green
-* Style: Minimalist, futuristic, mission-control aesthetic.
-* Experience: Dark, immersive, game-inspired interface.
+Built Different
 
-Roadmap
+DARE has a dark, minimalist aesthetic with deep navy backgrounds and toxic neon green accents. Its interface takes inspiration from mission-control systems, giving every challenge the feeling of being part of something bigger.
 
-* [x]	Core concept and product identity
-* [ ]	User onboarding
-* [ ]	Daily challenge system
-* [ ]	XP and leveling
-* [ ]	Difficulty progression
-* [ ]	Streak tracking
-* [ ]	Screen time reward system
-* [ ]	Global leaderboards
-* [ ]	Community challenges
-* [ ]	Game Master events
+Why DARE?
 
-Vision
+It’s easy to fall into the same routine every day. Spend hours on your phone, put things off, and end up feeling like nothing really happened.
 
-DARE aims to make real-world action more rewarding than passive screen consumption.
+DARE is here to change that.
 
-Complete the dare. Earn the reward.
+It gives you a reason to get out, try something new, and make memories instead of just scrolling through everyone else’s.
 
-The game starts when you put your phone down.
+Your life is the game. What are you waiting for?
+
+⸻
+
+DARE — The game starts when you put your phone down.
