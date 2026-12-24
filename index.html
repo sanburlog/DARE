@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" class="dark" suppressHydrationWarning>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0c0c0d" />
+    <meta
+      name="description"
+      content="One hard-ish mission a day, a hand of eight optional dares, and proof you actually did them."
+    />
+    <title>Dare — daily dares</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%23c3f53f'/%3E%3Cpath d='M53 13c2 14-10 20-10 33 0 6 4 10 10 10 7 0 12-6 12-15 8 8 13 17 13 28 0 14-12 25-28 25S22 83 22 69c0-17 12-27 21-38 4-5 8-11 10-18z' fill='%23000'/%3E%3C/svg%3E"
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("dare-theme");
+          if (t === "light") {
+            document.documentElement.classList.remove("dark");
+          } else {
+            document.documentElement.classList.add("dark");
+          }
+        } catch (e) {
+          document.documentElement.classList.add("dark");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

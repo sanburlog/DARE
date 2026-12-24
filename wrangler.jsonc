@@ -1,0 +1,30 @@
+{
+  "name": "dare",
+  "main": "worker/index.js",
+  "compatibility_date": "2025-03-01",
+  "assets": {
+    "directory": "dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB"
+    }
+  ],
+  "vars": {
+    "APP_ENV": "development"
+  },
+  "env": {
+    "development": {
+      "vars": {
+        "APP_ENV": "development"
+      }
+    },
+    "production": {
+      "vars": {
+        "APP_ENV": "production"
+      }
+    }
+  }
+}
